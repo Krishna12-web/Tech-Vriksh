@@ -1,0 +1,26 @@
+# Tech Vriksh - robots.txt
+# For complete documentation, visit https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*.xml$
+
+# Crawl-delay for responsible crawling
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://www.techvriksh.tech/sitemap.xml
+Sitemap: https://www.techvriksh.tech/sitemap-mobile.xml
+
+# Specific crawlers
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1

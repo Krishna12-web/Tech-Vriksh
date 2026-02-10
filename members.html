@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet the Tech Vriksh Community Members - Core Team, Volunteers, and Interns">
+    <meta name="robots" content="index, follow">
+    <title>Our Members - Tech Vriksh</title>
+    <link rel="canonical" href="https://www.techvriksh.tech/members.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .members-hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.05) 0%, rgba(0, 194, 146, 0.05) 100%);
+            text-align: center;
+        }
+
+        .members-search {
+            max-width: 600px;
+            margin: 2rem auto;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: 2px solid var(--border);
+            border-radius: 1rem;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1);
+        }
+
+        .filter-select {
+            padding: 1rem 1.5rem;
+            border: 2px solid var(--border);
+            border-radius: 1rem;
+            font-size: 1rem;
+            cursor: pointer;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .filter-select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .members-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .member-count {
+            display: inline-block;
+            margin-left: 0.5rem;
+            padding: 0.25rem 0.75rem;
+            background: var(--primary);
+            color: white;
+            border-radius: 1rem;
+            font-size: 0.875rem;
+        }
+
+        .cta-section {
+            text-align: center;
+            padding: 4rem 0;
+            background: var(--gradient-hero);
+            margin-top: 4rem;
+        }
+
+        .cta-section h2 {
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .members-search {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Primary">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-circle">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <span>Tech Vriksh</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#events" class="nav-link">Events</a>
+                <a href="members.html" class="nav-link active">Members</a>
+                <a href="index.html#join" class="nav-link">Join</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Activate light mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="members-hero">
+        <div class="container">
+            <h1 class="section-title">Meet Our Community</h1>
+            <p class="section-subtitle">500+ innovators building the future of technology</p>
+            
+            <div class="members-search">
+                <input type="text" class="search-input" id="memberSearch" placeholder="Search members by name, role, or city...">
+                <select class="filter-select" id="cityFilter">
+                    <option value="all">All Cities</option>
+                    <option value="bangalore">Bangalore</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="pune">Pune</option>
+                    <option value="hyderabad">Hyderabad</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- TABS -->
+    <section class="container">
+        <div class="members-tabs">
+            <button class="tab-btn active" data-tab="all">
+                All Members <span class="member-count">500+</span>
+            </button>
+            <button class="tab-btn" data-tab="core">
+                Core Team <span class="member-count">15</span>
+            </button>
+            <button class="tab-btn" data-tab="volunteers">
+                Volunteers <span class="member-count">200+</span>
+            </button>
+            <button class="tab-btn" data-tab="interns">
+                Interns <span class="member-count">150+</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- CORE TEAM -->
+    <section class="team-section" id="core-team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Core Team</h2>
+                <p class="section-subtitle">Leading Tech Vriksh's mission</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Core Team Members -->
+                <div class="team-card" data-category="core" data-city="bangalore">
+                    <div class="team-image">
+                        <img src="./member photos/krishna agrwal.jpeg" alt="Krishna Agarwal">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/krishna-agarwal13/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Krishna Agarwal</h3>
+                        <p class="team-role">Founder & Community Head</p>
+                        <p class="team-bio">AI/ML enthusiast | Bangalore</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="bangalore">
+                    <div class="team-image">
+                        <img src="./member photos/geetanjali.jpeg" alt="Priya Sharma">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/geetanjali-y-7146aa210/"><i class="fab fa-linkedin"></i></a>                               
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Geetanjali</h3>
+                        <p class="team-role">Design Head</p>
+                        <p class="team-bio">Full-stack developer | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="mumbai">
+                    <div class="team-image">
+                        <img src="./member photos/priyanshi .jpeg" alt="Rahul Verma">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/priyanshi-bhardwaj-88149a293/"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/Pinsu27"><i class="fab fa-github"></i></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Priyanshi Bhardwaj</h3>
+                        <p class="team-role">Event Management Lead</p>
+                        <p class="team-bio">Event specialist | Delhi</p>
+                    </div>
+                </div>            
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/krishna.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/krishna-saini-tech/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/Krishna12-web" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Krishna Saini</h3>
+                        <p class="team-role">Tech Team</p>
+                        <p class="team-bio">AI/ML Engineer | Noida</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/pooja.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/pooja-kumari-0a1987259/"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/Pooja9798274"><i class="fab fa-github"></i></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Pooja</h3>
+                        <p class="team-role">Tech Team </p>
+                        <p class="team-bio">Frontend Developer | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/lakshay.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/lakshya-mishra-51680332b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin"></i></a>
+                                
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Lakshay</h3>
+                        <p class="team-role">Tech Team</p>
+                        <p class="team-bio">DevOps expert | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="hyderabad">
+                    <div class="team-image">
+                        <img src="./member photos/gunjan.jpeg" alt="Neha Singh">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Gunjan</h3>
+                        <p class="team-role">Video Editor</p>
+                        <p class="team-bio">Digital marketer | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/mansi.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Mansi Verma</h3>
+                        <p class="team-role">Poster Designer and Content</p>
+                        <p class="team-bio">Designer | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/manan.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/manan-lamba-757875282/"><i class="fab fa-linkedin"></i></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Manan</h3>
+                        <p class="team-role">Poster Designer</p>
+                        <p class="team-bio">Designer | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/aditi.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/aditipandey07"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/aditipandey07"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Aditi Pandey</h3>
+                        <p class="team-role">Researcher</p>
+                        <p class="team-bio">Backend Developer | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/anikesh.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/anikesh-kumar-1b87b42a5"><i class="fab fa-linkedin"></i></a>
+                                
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Anikesh</h3>
+                        <p class="team-role">Researcher</p>
+                        <p class="team-bio">Backend Developer | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/mukund.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/mukund-thakur-22b09b223/"><i class="fab fa-linkedin"></i></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Mukund</h3>
+                        <p class="team-role">Researcher</p>
+                        <p class="team-bio">Software Enginner | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="./member photos/sejal.jpeg" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/sejal-kamble-567261291"><i class="fab fa-linkedin"></i></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Sejal Kamble</h3>
+                        <p class="team-role">Whatsapp Community Managemnet</p>
+                        <p class="team-bio">Fronmtend Developer | Delhi</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-category="core" data-city="pune">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300" alt="Amit Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="https://www.linkedin.com/in/nikhil-bindal-185403339/"><i class="fab fa-linkedin"></i></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Nikhil</h3>
+                        <p class="team-role">Whatspp Community Management</p>
+                        <p class="team-bio">DevOps expert | Delhi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Want to Join Our Team?</h2>
+            <p style="font-size: 1.125rem; color: var(--text-secondary); margin-bottom: 2rem;">
+                We're always looking for passionate individuals to join our community
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <button class="btn btn-primary" onclick="window.location.href='index.html#join'">
+                    <i class="fas fa-users"></i> Join Now
+                </button>
+                <button class="btn btn-secondary" onclick="window.location.href='index.html#contact'">
+                    <i class="fas fa-envelope"></i> Contact Us
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-seedling"></i>
+                        <span>Tech Vriksh</span>
+                    </div>
+                    <p>Empowering India's next generation of innovators through technology, collaboration, and community.</p>
+                    <div class="newsletter-signup">
+                        <h4>Subscribe to Newsletter</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#events">Events</a></li>
+                        <li><a href="index.html#resources">Resources</a></li>
+                        <li><a href="members.html">Members</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="index.html#internships">Internships</a></li>
+                        <li><a href="index.html#gallery">Gallery</a></li>
+                        <li><a href="index.html#join">Join Us</a></li>
+                        <li><a href="index.html#sponsor">Be a Sponsor</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Tech Vriksh. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart"></i> by Tech Vriksh Community</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        // Member search and filter functionality
+        const searchInput = document.getElementById('memberSearch');
+        const cityFilter = document.getElementById('cityFilter');
+        const memberCards = document.querySelectorAll('.team-card');
+
+        function filterMembers() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedCity = cityFilter.value;
+
+            memberCards.forEach(card => {
+                const name = card.querySelector('h3').textContent.toLowerCase();
+                const role = card.querySelector('.team-role').textContent.toLowerCase();
+                const bio = card.querySelector('.team-bio').textContent.toLowerCase();
+                const city = card.getAttribute('data-city');
+
+                const matchesSearch = name.includes(searchTerm) || role.includes(searchTerm) || bio.includes(searchTerm);
+                const matchesCity = selectedCity === 'all' || city === selectedCity;
+
+                if (matchesSearch && matchesCity) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        searchInput.addEventListener('input', filterMembers);
+        cityFilter.addEventListener('change', filterMembers);
+
+        // Tab filtering
+        const tabButtons = document.querySelectorAll('.members-tabs .tab-btn');
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                const tab = button.getAttribute('data-tab');
+                
+                memberCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (tab === 'all' || category === tab) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

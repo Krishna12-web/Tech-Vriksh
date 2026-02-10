@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tech Vriksh - India's Leading Student-Led Tech Community organizing hackathons, workshops, and innovation events across AI, ML, Cloud, Web3, and AR/VR">
+    <meta name="keywords" content="Tech Vriksh, Student Tech Community, Hackathons, AI, ML, Cloud Computing, Web3, AR/VR, Workshops, Innovation">
+    <meta property="og:title" content="Tech Vriksh - Empowering Innovators">
+    <meta property="og:description" content="India's most active student tech movement">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/assets/og-image.jpg">
+    <title>Tech Vriksh - India's Leading Student-Led Tech Community</title>
+    <!-- Inline critical CSS for faster first paint -->
+    <style>
+      :root { --primary:#3B82F6; --secondary:#10B981; --bg-primary:#0F172A; --bg-secondary:#1E293B; --text-primary:#F1F5F9; --text-secondary:#CBD5E1; --border:#334155; --gradient-primary:linear-gradient(135deg,#0066FF 0%,#00C292 100%); }
+      body { margin:0; font-family:'Inter',sans-serif; background:var(--bg-primary); color:var(--text-primary); }
+      .navbar { position:fixed; top:0; left:0; width:100%; background:rgba(15,23,42,.95); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); display:flex; z-index:10000; border-bottom:1px solid rgba(59,130,246,.1); }
+      .nav-container { width:100%; max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:1rem 1.5rem; }
+      .nav-links { display:flex; gap:2rem; align-items:center; }
+      .nav-link { text-decoration:none; color:var(--text-primary); font-weight:500; font-size:.95rem; }
+      .hero-section { min-height:100vh; display:flex; align-items:center; justify-content:center; padding-top:80px; }
+      .hero-title { font-family:'Poppins',sans-serif; font-size:clamp(2.4rem,6vw,3.5rem); line-height:1.2; margin:0 0 1rem; background:var(--gradient-primary); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+      .btn { font-family:'Poppins',sans-serif; display:inline-flex; align-items:center; gap:.5rem; padding:.875rem 1.75rem; border:none; border-radius:1rem; cursor:pointer; font-weight:600; }
+      .btn-primary { background:var(--gradient-primary); color:#fff; }
+      html.theme-light body, body.theme-light { background:#F8FAFC; color:#0F172A; }
+    </style>
+    <!-- Preload stylesheet and swap -->
+    <link rel="preload" href="styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="styles.css"></noscript>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <!-- Defer icon font loading -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+        <!-- Canonical URL -->
+        <link rel="canonical" href="https://www.techvriksh.tech/" />
+        <!-- Security & SEO Meta Tags -->
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+        <meta property="og:url" content="https://www.techvriksh.tech/">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Tech Vriksh - India's Leading Student-Led Tech Community">
+        <meta name="twitter:description" content="Empowering innovators through hackathons, workshops, and innovation events across AI, ML, Cloud, Web3, and AR/VR">
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <script>/* Theme auto detect */(function(){try{var s=localStorage.getItem('tv-theme');var prefers=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches; if(s==='light'||(!s&&prefers)){document.documentElement.classList.add('theme-light');}}catch(e){}})();</script>
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Tech Vriksh",
+            "url": "https://www.techvriksh.tech", 
+            "logo": "https://www.techvriksh.tech/assets/logo.png",
+            "sameAs": [
+                "https://www.linkedin.com/company/techvriksh",
+                "https://github.com/techvriksh",
+                "https://twitter.com/techvriksh"
+            ],
+            "description": "India's leading student-led tech community organizing hackathons, workshops, and innovation events across AI, ML, Cloud, Web3, and AR/VR.",
+            "event": [
+                {
+                    "@type": "Event",
+                    "name": "AI/ML Hackathon 2025",
+                    "startDate": "2025-12-15T09:00:00+05:30",
+                    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+                    "eventStatus": "https://schema.org/EventScheduled",
+                    "location": {
+                        "@type": "VirtualLocation",
+                        "url": "https://www.techvriksh.example/events/ai-ml-hackathon-2025"
+                    },
+                    "description": "Build innovative AI solutions with industry mentors.",
+                    "image": ["https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600"],
+                    "organizer": {"@type": "Organization", "name": "Tech Vriksh"}
+                },
+                {
+                    "@type": "Event",
+                    "name": "Cloud Computing Workshop",
+                    "startDate": "2025-12-01T10:00:00+05:30",
+                    "location": {
+                        "@type": "Place",
+                        "name": "Bangalore",
+                        "address": {"@type": "PostalAddress", "addressLocality": "Bangalore", "addressCountry": "IN"}
+                    },
+                    "description": "Master AWS, Azure, and Google Cloud Platform.",
+                    "image": ["https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=600"],
+                    "organizer": {"@type": "Organization", "name": "Tech Vriksh"}
+                },
+                {
+                    "@type": "Event",
+                    "name": "Web3 & Blockchain Summit",
+                    "startDate": "2025-12-20T10:00:00+05:30",
+                    "location": {
+                        "@type": "Place",
+                        "name": "Mumbai",
+                        "address": {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN"}
+                    },
+                    "description": "Explore decentralized future with crypto experts.",
+                    "image": ["https://images.unsplash.com/photo-1558403194-611308249627?w=600"],
+                    "organizer": {"@type": "Organization", "name": "Tech Vriksh"}
+                }
+            ]
+        }
+        </script>
+</head>
+<body>
+    <!-- LOADING SCREEN -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="logo-container">
+                <div class="logo-circle-large">
+                    <img src="Tech Vriksh Official Logo.jpeg" alt="Tech Vriksh Logo" class="logo-image" title="Tech Vriksh - India's Leading Tech Community">
+                    <svg class="logo-animated" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                        <!-- Seed/Leaf Design - Fallback SVG -->
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00C292;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#0066FF;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="48" fill="none" stroke="url(#logoGradient)" stroke-width="2" opacity="0.3"/>
+                        <path d="M50 15 Q65 35 60 50 Q55 65 50 75 Q45 65 40 50 Q35 35 50 15" fill="url(#logoGradient)"/>
+                        <circle cx="50" cy="50" r="6" fill="url(#logoGradient)"/>
+                    </svg>
+                    <div class="logo-pulse"></div>
+                </div>
+            </div>
+            <h1 class="preloader-title">Tech Vriksh</h1>
+            <p class="preloader-subtitle">India's Leading Tech Community</p>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <div class="preloader-tips">
+                <div class="tip-item">🚀 Innovate with us</div>
+                <div class="tip-item">🤝 Join a community</div>
+                <div class="tip-item">💡 Build amazing things</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GLOBAL HEADER / NAVBAR -->
+    <header>
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Primary">
+        <div class="container nav-container">
+            <a href="#home" class="nav-logo">
+                <div class="logo-circle">
+                    <img src="Tech Vriksh Official Logo.jpeg" alt="Tech Vriksh Logo" class="logo-image-nav" title="Tech Vriksh">
+                    <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                        <!-- Fallback SVG Logo -->
+                        <defs>
+                            <linearGradient id="navLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00C292;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#0066FF;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M50 15 Q65 35 60 50 Q55 65 50 75 Q45 65 40 50 Q35 35 50 15" fill="url(#navLogoGradient)"/>
+                        <circle cx="50" cy="50" r="6" fill="url(#navLogoGradient)"/>
+                    </svg>
+                </div>
+                <span>Tech Vriksh</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                
+                <!-- Events Dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#events" class="nav-link dropdown-toggle">Events <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#events" class="dropdown-item">Upcoming Events</a>
+                        <a href="#events" class="dropdown-item">Past Events</a>
+                        <a href="#events" class="dropdown-item">All Events</a>
+                    </div>
+                </div>
+                
+                <a href="members.html" class="nav-link">Members</a>
+                <a href="#community" class="nav-link">Join Us</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Activate light mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    </header>
+
+    <main id="mainContent">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <canvas id="particlesCanvas"></canvas>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-text" data-aos="fade-up">
+                <h1 class="hero-title">Empowering Innovators</h1>
+                <div class="hero-tags">
+                    <span class="tag">Hackathons</span>
+                    <span class="tag">AI</span>
+                    <span class="tag">Cloud</span>
+                    <span class="tag">Web3</span>
+                    <span class="tag">ML</span>
+                    <span class="tag">AR/VR</span>
+                </div>
+                <p class="hero-subtitle">India's most active student tech movement</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="openJoinModal()">
+                        <i class="fas fa-users"></i> Join Our Community
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('sponsor')">
+                        <i class="fas fa-handshake"></i> Host an Event
+                    </button>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Scroll to explore</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENT BADGES -->
+    <section class="badges-section">
+        <div class="container">
+            <div class="badges-scroll">
+                <div class="badge-item">
+                    <i class="fas fa-trophy"></i>
+                    <span>Best Tech Community 2024</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fas fa-award"></i>
+                    <span>Excellence in Innovation</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fas fa-medal"></i>
+                    <span>Top Student Organization</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fas fa-star"></i>
+                    <span>4.9/5 Community Rating</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fas fa-certificate"></i>
+                    <span>Certified Tech Partner</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMUNITY STATS -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="stat-number" data-target="500">0</h3>
+                    <p class="stat-label">Members</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p class="stat-label">Cities</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                    <h3 class="stat-number" data-target="10">0</h3>
+                    <p class="stat-label">Events</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon"><i class="fas fa-microphone"></i></div>
+                    <h3 class="stat-number" data-target="20">0</h3>
+                    <p class="stat-label">Speakers</p>
+                </div>
+            </div>
+            <div class="sr-only" aria-live="polite" id="statsLive" aria-label="Updated statistics"></div>
+        </div>
+    </section>
+
+    <!-- UPCOMING EVENTS CAROUSEL -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Join us in our journey to empower innovation</p>
+            </div>
+
+            <div class="event-tabs" data-aos="fade-up">
+                <button class="tab-btn active" data-tab="upcoming" onclick="filterEvents('upcoming')">Upcoming</button>
+                <button class="tab-btn" data-tab="past" onclick="filterEvents('past')">Past</button>
+                <button class="tab-btn" data-tab="all" onclick="filterEvents('all')">All Events</button>
+            </div>
+            
+            <div class="events-carousel" id="eventsCarousel" data-aos="fade-up" data-aos-delay="100">
+                <div class="event-card own-event" data-event-type="upcoming" data-event-name="The Code Of Clues">
+                    <div class="event-badge">Tech Vriksh Event</div>
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600" alt="The Code Of Clues coding challenge" loading="lazy" decoding="async" width="600" height="400">
+                        <div class="event-overlay">
+                            <button class="btn btn-primary" onclick="openEventGallery('The Code Of Clues')">View Gallery</button>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-countdown" data-date="2025-10-15">
+                            <span class="countdown-item"><strong id="days-4">0</strong> Days</span>
+                            <span class="countdown-item"><strong id="hours-4">0</strong> Hours</span>
+                            <span class="countdown-item"><strong id="mins-4">0</strong> Mins</span>
+                        </div>
+                        <h3>The Code Of Clues</h3>
+                        <p>Upcoming Event - Solve mysterious coding challenges and unlock hidden secrets</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar"></i> Oct 15, 2025</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Online</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PAST EVENTS -->
+                <div class="event-card past-event" data-event-type="past" data-event-name="TechPath 1.0">
+                    <div class="event-badge">Past Event</div>
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" alt="TechPath 1.0 Hackathon" loading="lazy" decoding="async" width="600" height="400">
+                        <div class="event-overlay">
+                            <button class="btn btn-primary" onclick="openEventGallery('TechPath 1.0')">View Gallery</button>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>TechPath 1.0</h3>
+                        <p>Our inaugural hackathon bringing students together to build innovative solutions</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar"></i> Mar 15, 2024</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Virtual</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card past-event" data-event-type="past" data-event-name="TechPath 2.0">
+                    <div class="event-badge">Past Event</div>
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600" alt="TechPath 2.0 Hackathon" loading="lazy" decoding="async" width="600" height="400">
+                        <div class="event-overlay">
+                            <button class="btn btn-primary" onclick="openEventGallery('TechPath 2.0')">View Gallery</button>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>TechPath 2.0</h3>
+                        <p>Enhanced hackathon with larger participation and more innovative projects</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar"></i> Aug 20, 2024</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Bangalore</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card past-event" data-event-type="past" data-event-name="Data Science Workshop">
+                    <div class="event-badge">Past Event</div>
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600" alt="Data Science Workshop" loading="lazy" decoding="async" width="600" height="400">
+                        <div class="event-overlay">
+                            <button class="btn btn-primary" onclick="openEventGallery('Data Science Workshop')">View Gallery</button>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Data Science Workshop</h3>
+                        <p>Learn data analysis, visualization, and machine learning fundamentals</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar"></i> Apr 10, 2024</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card past-event" data-event-type="past" data-event-name="Gen AI Workshop">
+                    <div class="event-badge">Past Event</div>
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1677442d019cecf8a57d325fe550d57a60b51ac1e?w=600" alt="Gen AI Workshop" loading="lazy" decoding="async" width="600" height="400">
+                        <div class="event-overlay">
+                            <button class="btn btn-primary" onclick="openEventGallery('Gen AI Workshop')">View Gallery</button>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Gen AI Workshop</h3>
+                        <p>Explore generative AI, LLMs, and latest advances in artificial intelligence</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar"></i> May 22, 2024</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Delhi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card past-event" data-event-type="past" data-event-name="Research Mastery Workshop">
+                    <div class="event-badge">Past Event</div>
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600" alt="Research Mastery Workshop" loading="lazy" decoding="async" width="600" height="400">
+                        <div class="event-overlay">
+                            <button class="btn btn-primary" onclick="openEventGallery('Research Mastery Workshop')">View Gallery</button>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Research Mastery Workshop</h3>
+                        <p>Master research methodologies, paper writing, and academic publishing</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar"></i> Jun 18, 2024</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Bangalore</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card past-event" data-event-type="past" data-event-name="Snap the Lens">
+                    <div class="event-badge">Past Event</div>
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a08e8c1e34?w=600" alt="Snap the Lens Photography" loading="lazy" decoding="async" width="600" height="400">
+                        <div class="event-overlay">
+                            <button class="btn btn-primary" onclick="openEventGallery('Snap the Lens')">View Gallery</button>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Snap the Lens</h3>
+                        <p>Photography and videography showcase featuring the best moments from our events</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar"></i> Jul 12, 2024</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Virtual</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card past-event" data-event-type="past" data-event-name="Tech Baithak">
+                    <div class="event-badge">Past Event</div>
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600" alt="Tech Baithak Meetup" loading="lazy" decoding="async" width="600" height="400">
+                        <div class="event-overlay">
+                            <button class="btn btn-primary" onclick="openEventGallery('Tech Baithak')">View Gallery</button>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Tech Baithak</h3>
+                        <p>Casual tech meetup where members share ideas and connect over tech discussions</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar"></i> Sep 05, 2024</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Pune</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EVENT CALENDAR INTEGRATION -->
+            <div class="calendar-export" data-aos="fade-up">
+                <h3>📅 Export Events to Your Calendar</h3>
+                <p>Never miss an event! Add all Tech Vriksh events to your calendar.</p>
+                <div class="export-buttons">
+                    <button class="btn btn-outline" onclick="window.exportToGoogleCalendar()">
+                        <i class="fab fa-google"></i> Google Calendar
+                    </button>
+                    <button class="btn btn-outline" onclick="window.exportToiCal()">
+                        <i class="fas fa-calendar"></i> iCal / Outlook
+                    </button>
+                    <button class="btn btn-outline" onclick="window.downloadEventsList()">
+                        <i class="fas fa-download"></i> Download (CSV)
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EVENT GALLERY MODAL -->
+    <div id="eventGalleryModal" class="modal">
+        <div class="modal-content event-gallery-content">
+            <span class="close-modal" onclick="closeEventGallery()">&times;</span>
+            <h2 id="galleryTitle">Event Gallery</h2>
+            <div id="galleryGrid" class="gallery-grid">
+                <!-- Photos will be loaded dynamically based on event -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT US -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">About Tech Vriksh</h2>
+                <p class="section-subtitle">Growing innovation, nurturing talent</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-right">
+                    <div class="about-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Our Mission</h3>
+                    <p>To empower students with cutting-edge technology skills and create a thriving ecosystem of innovation, collaboration, and growth across India.</p>
+                </div>
+
+                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="about-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Our Vision</h3>
+                    <p>To become India's largest student-led tech community, fostering the next generation of innovators and technology leaders.</p>
+                </div>
+
+                <div class="about-card" data-aos="fade-left" data-aos-delay="200">
+                    <div class="about-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Our Values</h3>
+                    <p>Innovation, Collaboration, Integrity, Excellence, and Inclusivity drive everything we do at Tech Vriksh.</p>
+                </div>
+            </div>
+
+            <!-- Founder's Message -->
+            <div class="founders-message" data-aos="fade-up">
+                <div class="founder-image">
+                    <div class="image-glow"></div>
+                    <img src="./member photos/krishna agrwal.jpeg" alt="Krishna Agarwal" width="400" height="400" loading="lazy" decoding="async">
+                </div>
+                <div class="founder-content">
+                    <h3>Founder's Message</h3>
+                    <blockquote>
+                        "At Tech Vriksh, we believe innovation grows where collaboration thrives. Our mission is to create a peaceful yet powerful ecosystem where every student can discover their potential, learn cutting-edge technologies, and build solutions that matter."
+                    </blockquote>
+                    <div class="founder-signature">
+                        <p><strong>Krishna Agarwal</strong></p>
+                        <p>Founder & Community Head</p>
+                    </div>
+                </div>
+            </div>
+
+
+
+    <!-- CORE TEAM HIGHLIGHTS -->
+    <section id="members" class="team-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Meet Our Core Team</h2>
+                <p class="section-subtitle">The minds behind Tech Vriksh</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="team-image">
+                        <img src="./member photos/krishna agrwal.jpeg" alt="Portrait of Krishna Agarwal - Founder" loading="lazy" decoding="async" width="300" height="300">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Krishna Agarwal</h3>
+                        <p class="team-role">Founder & Community Head</p>
+                        <p class="team-bio">Passionate about AI/ML and community building</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image">
+                        <img src="./member photos/geetanjali.jpeg" alt="Portrait of Priya Sharma - Tech Lead" loading="lazy" decoding="async" width="300" height="300">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Priya Sharma</h3>
+                        <p class="team-role">Tech Lead</p>
+                        <p class="team-bio">Full-stack developer & cloud enthusiast</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-image">
+                        <img src="./member photos/priyanshi .jpeg" alt="Portrait of Rahul Verma - Events Coordinator" loading="lazy" decoding="async" width="300" height="300">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Rahul Verma</h3>
+                        <p class="team-role">Events Coordinator</p>
+                        <p class="team-bio">Making events memorable and impactful</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image">
+                        <img src="./member photos/krishna.jpeg" alt="Portrait of Priya Sharma - Tech Lead" loading="lazy" decoding="async" width="300" height="300">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Krishna Saini</h3>
+                        <p class="team-role">Tech Team</p>
+                        <p class="team-bio">AI/ML Engineer & Data Scientist</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image">
+                        <img src="./member photos/lakshay.jpeg" alt="Portrait of Priya Sharma - Tech Lead" loading="lazy" decoding="async" width="300" height="300">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Lakshay</h3>
+                        <p class="team-role">Tech Team</p>
+                        <p class="team-bio">Full-stack developer & cloud enthusiast</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image">
+                        <img src="./member photos/pooja.jpeg" alt="Portrait of Priya Sharma - Tech Lead" loading="lazy" decoding="async" width="300" height="300">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Pooja</h3>
+                        <p class="team-role">Tech Team</p>
+                        <p class="team-bio">Frontend developer </p>
+                    </div>
+                </div>
+<!-- 
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300" alt="Portrait of Ananya Desai - Community Manager" loading="lazy" decoding="async" width="300" height="300">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Ananya Desai</h3>
+                        <p class="team-role">Community Manager</p>
+                        <p class="team-bio">Building bridges between innovators</p>
+                    </div>
+                </div>
+            </div> -->
+
+            <div class="text-center" data-aos="fade-up">
+                <a href="members.html" class="btn btn-outline">View All Members <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-subtitle">Moments that define us</p>
+            </div>
+
+            <div class="gallery-filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hackathons">Hackathons</button>
+                <button class="filter-btn" data-filter="workshops">Workshops</button>
+                <button class="filter-btn" data-filter="meetups">Meetups</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="hackathons" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600" alt="Students collaborating at AI Hackathon" loading="lazy" decoding="async" width="600" height="400">
+                    <div class="gallery-overlay">
+                        <p class="gallery-title">AI Hackathon 2024</p>
+                        <p>Mumbai • 200+ participants</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="workshops" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=600" alt="Instructor leading cloud workshop" loading="lazy" decoding="async" width="600" height="400">
+                    <div class="gallery-overlay">
+                        <p class="gallery-title">Cloud Workshop</p>
+                        <p>Bangalore • 150+ attendees</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="meetups" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600" alt="Community networking meetup" loading="lazy" decoding="async" width="600" height="400">
+                    <div class="gallery-overlay">
+                        <p class="gallery-title">Tech Meetup</p>
+                        <p>Delhi • 100+ members</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="hackathons" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1558403194-611308249627?w=600" alt="Web3 summit keynote stage" loading="lazy" decoding="async" width="600" height="400">
+                    <div class="gallery-overlay">
+                        <p class="gallery-title">Web3 Summit</p>
+                        <p>Pune • 250+ developers</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="workshops" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600" alt="Students collaborating during leadership workshop" loading="lazy" decoding="async" width="600" height="400">
+                    <div class="gallery-overlay">
+                        <p class="gallery-title">Leadership Workshop</p>
+                        <p>Virtual • 300+ students</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="meetups" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600" alt="Conference audience listening to speaker" loading="lazy" decoding="async" width="600" height="400">
+                    <div class="gallery-overlay">
+                        <p class="gallery-title">Tech Conference</p>
+                        <p>Hyderabad • 400+ attendees</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">What Our Community Says</h2>
+                <p class="section-subtitle">Real stories from real innovators</p>
+            </div>
+
+            <!-- ALL TESTIMONIALS (Featured + Community Submitted) -->
+            <div class="testimonials-grid-combined" data-aos="fade-up">
+                <!-- Featured Testimonials -->
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Tech Vriksh transformed my understanding of AI and machine learning. The workshops are world-class and the community is incredibly supportive!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Portrait of Rohan Mehta" loading="lazy" decoding="async" width="100" height="100">
+                        <div>
+                            <p class="author-name"><strong>Rohan Mehta</strong></p>
+                            <p>AI Enthusiast, IIT Delhi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Being part of Tech Vriksh opened doors I never imagined. The networking opportunities and mentorship are invaluable!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" alt="Portrait of Sneha Patel" loading="lazy" decoding="async" width="100" height="100">
+                        <div>
+                            <p class="author-name"><strong>Sneha Patel</strong></p>
+                            <p>Web Developer, NIT Trichy</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The hackathons organized by Tech Vriksh are intense, educational, and incredibly fun. Best tech community in India!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Portrait of Arjun Singh" loading="lazy" decoding="async" width="100" height="100">
+                        <div>
+                            <p class="author-name"><strong>Arjun Singh</strong></p>
+                            <p>Blockchain Developer, BITS Pilani</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUBMIT YOUR TESTIMONIAL FORM -->
+            <div class="testimonial-submission" data-aos="fade-up" data-aos-delay="200">
+                <h3>Share Your Experience</h3>
+                <p>Help us inspire more innovators by sharing your Tech Vriksh story</p>
+                <form id="testimonialForm" class="testimonial-form">
+                    <div class="form-row">
+                        <input type="text" id="testi-name" placeholder="Your Name" required>
+                        <input type="email" id="testi-email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" id="testi-title" placeholder="Your Title (e.g., AI Enthusiast)" required>
+                        <select id="testi-rating" required>
+                            <option value="">Select Rating</option>
+                            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                            <option value="4">⭐⭐⭐⭐ Very Good</option>
+                            <option value="3">⭐⭐⭐ Good</option>
+                            <option value="2">⭐⭐ Fair</option>
+                            <option value="1">⭐ Poor</option>
+                        </select>
+                    </div>
+                    <textarea id="testi-text" placeholder="Share your testimonial..." rows="4" required></textarea>
+                    <div id="testimonialMessage" class="form-message"></div>
+                    <button type="submit" class="btn btn-primary">Submit Testimonial</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPONSOR SECTION -->
+    <section id="sponsor" class="sponsor-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Be a Sponsor</h2>
+                <p class="section-subtitle">Partner with India's fastest-growing tech community</p>
+            </div>
+
+            <div class="sponsor-benefits" data-aos="fade-up">
+                <div class="benefit-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Reach 500+ Students</h3>
+                    <p>Access to talented developers across 50+ cities</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Brand Visibility</h3>
+                    <p>Prominent logo placement at all events</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Recruitment Pipeline</h3>
+                    <p>Early access to top talent from our community</p>
+                </div>
+            </div>
+
+            <!-- <div class="sponsor-logos" data-aos="fade-up">
+                <h3>Our Past Partners</h3>
+                <div class="logo-grid">
+                    <div class="partner-logo">Partner 1</div>
+                    <div class="partner-logo">Partner 2</div>
+                    <div class="partner-logo">Partner 3</div>
+                    <div class="partner-logo">Partner 4</div>
+                </div>
+            </div> -->
+
+            <div class="sponsor-form-container" data-aos="fade-up">
+                <form id="sponsorForm" class="sponsor-form" aria-label="Partnership inquiry form">
+                    <h3>Partnership Inquiry</h3>
+                    <p class="form-subtitle">Join us in creating tech experiences</p>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="company-name">Company Name <span class="required">*</span></label>
+                            <input type="text" id="company-name" placeholder="Your organization" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" placeholder="contact@company.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-person">Contact Person <span class="required">*</span></label>
+                            <input type="text" id="contact-person" placeholder="Full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phone" placeholder="+91" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="partnership-type">Partnership Type <span class="required">*</span></label>
+                        <select id="partnership-type" required>
+                            <option value="">Select partnership type</option>
+                            <option value="event">Event Sponsor</option>
+                            <option value="gold">Gold Partner</option>
+                            <option value="platinum">Platinum Partner</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="objectives">Your Objectives <span class="required">*</span></label>
+                        <textarea id="objectives" placeholder="Tell us about your goals and vision" rows="4" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Submit Partnership Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOIN TECH VRIKSH -->
+    <section id="community" class="community-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Join Tech Vriksh</h2>
+                <p class="section-subtitle">Be part of something bigger</p>
+            </div>
+
+            <!-- REGISTRATION FORM -->
+            <div class="registration-container" data-aos="fade-up">
+                <form id="regForm" class="registration-form" aria-label="User registration form">
+                    <h3>Quick Registration</h3>
+                    <p class="form-subtitle">Create your Tech Vriksh account</p>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" placeholder="your.email@domain.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password <span class="required">*</span></label>
+                        <input type="password" id="password" placeholder="Create a strong password" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Register</button>
+                </form>
+            </div>
+
+            <div class="membership-tiers" data-aos="fade-up">
+                <div class="tier-card">
+                    <div class="tier-icon"><i class="fas fa-user"></i></div>
+                    <h3>Volunteer</h3>
+                    <p>Help organize events and workshops</p>
+                    <ul class="tier-benefits">
+                        <li><i class="fas fa-check"></i> Event access</li>
+                        <li><i class="fas fa-check"></i> Community network</li>
+                        <li><i class="fas fa-check"></i> Certificate</li>
+                    </ul>
+                    <button class="btn btn-outline">Join as Volunteer</button>
+                </div>
+
+                <div class="tier-card featured">
+                    <div class="tier-badge">Most Popular</div>
+                    <div class="tier-icon"><i class="fas fa-user-graduate"></i></div>
+                    <h3>Intern</h3>
+                    <p>Work on real projects with mentors</p>
+                    <ul class="tier-benefits">
+                        <li><i class="fas fa-check"></i> All Volunteer benefits</li>
+                        <li><i class="fas fa-check"></i> Hands-on projects</li>
+                        <li><i class="fas fa-check"></i> Mentorship</li>
+                        <li><i class="fas fa-check"></i> Stipend</li>
+                    </ul>
+                    <button class="btn btn-primary">Apply for Internship</button>
+                </div>
+
+                <div class="tier-card">
+                    <div class="tier-icon"><i class="fas fa-star"></i></div>
+                    <h3>Core Team</h3>
+                    <p>Lead initiatives and shape the future</p>
+                    <ul class="tier-benefits">
+                        <li><i class="fas fa-check"></i> All Intern benefits</li>
+                        <li><i class="fas fa-check"></i> Leadership role</li>
+                        <li><i class="fas fa-check"></i> Decision making</li>
+                        <li><i class="fas fa-check"></i> Exclusive perks</li>
+                    </ul>
+                    <a href="https://forms.gle/E1YxDgo8pnfFjbTP8" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Apply to Core Team</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's build something amazing together</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@techvriksh.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Bangalore, India</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/techvriksh" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/techvriksh" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/techvriksh" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.youtube.com/@techvriksh" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://twitter.com/techvriksh" target="_blank" rel="noopener noreferrer" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" data-aos="fade-left" aria-label="Contact form">
+                    <div class="form-group">
+                        <label for="contact-name">Full Name <span class="required">*</span></label>
+                        <input type="text" id="contact-name" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="contact-email" placeholder="your.email@domain.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-purpose">Purpose of Contact <span class="required">*</span></label>
+                        <select id="contact-purpose" required>
+                            <option value="">Select a purpose</option>
+                            <option value="join">Join Community</option>
+                            <option value="sponsor">Sponsorship</option>
+                            <option value="partner">Partnership</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message <span class="required">*</span></label>
+                        <textarea id="contact-message" placeholder="Tell us about your inquiry..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    </main>
+    <footer class="footer" role="contentinfo" aria-label="Site Footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-cta">
+                    <h2>Join Tech Vriksh Community</h2>
+                    <p>Be part of India's most active tech community or help us grow</p>
+                    <div class="footer-cta-buttons">
+                        <a href="https://forms.gle/CCyMWwfZBeB7QFwdA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fas fa-users"></i> Tech Vriksh Joining
+                        </a>
+                        <a href="https://forms.gle/E1YxDgo8pnfFjbTP8" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fas fa-briefcase"></i> Tech Vriksh Hiring
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <i class="fas fa-seedling"></i>
+                            <span>Tech Vriksh</span>
+                        </div>
+                        <p>Empowering India's next generation of innovators through hackathons, workshops, and innovation events.</p>
+                        <div class="newsletter-signup">
+                            <h4>Subscribe to Newsletter</h4>
+                            <form class="newsletter-form" id="newsletterForm">
+                                <input type="email" placeholder="Enter your email" required>
+                                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#events">Events</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="members.html">Members</a></li>
+                            <li><a href="#community">Community</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="terms-of-service.html">Terms of Service</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                            <li><a href="#sponsor">Become a Sponsor</a></li>
+                            <li><a href="#join">Join Us</a></li>
+                            <li><a href="members.html">Our Team</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Connect With Us</h4>
+                        <div class="footer-social">
+                            <a href="https://www.linkedin.com/company/techvriksh" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://www.instagram.com/techvriksh" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://github.com/techvriksh" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.youtube.com/@techvriksh" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="https://twitter.com/techvriksh" target="_blank" rel="noopener noreferrer" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                        <div class="footer-contact-info">
+                            <p><strong>Email:</strong> hello@techvriksh.com</p>
+                            <p><strong>Phone:</strong> +91 98765 43210</p>
+                            <p><strong>Location:</strong> Bangalore, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Tech Vriksh. All rights reserved.</p>
+                    <p>Made with <i class="fas fa-heart"></i> by Tech Vriksh Community | 
+                    <a href="privacy-policy.html">Privacy</a> | 
+                    <a href="terms-of-service.html">Terms</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- FLOATING ACTION MENU -->
+    <div class="fab-container" id="fabContainer">
+        <button class="fab-main" id="fabMain">
+            <i class="fas fa-plus"></i>
+        </button>
+        <div class="fab-menu" id="fabMenu">
+            <a href="#join" class="fab-item" data-tooltip="Join Community">
+                <i class="fas fa-users"></i>
+            </a>
+            <a href="#events" class="fab-item" data-tooltip="Upcoming Events">
+                <i class="fas fa-calendar"></i>
+            </a>
+            <a href="#contact" class="fab-item" data-tooltip="Contact Us">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="#resources" class="fab-item" data-tooltip="Resources">
+                <i class="fas fa-book"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- JOIN COMMUNITY MODAL -->
+    <div id="joinModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeJoinModal()">&times;</span>
+            <h2>Join Our Community</h2>
+            <p class="modal-subtitle">Fill in your details to become part of Tech Vriksh</p>
+            <form id="joinForm" class="modal-form" aria-label="Join community form">
+                <div class="form-group">
+                    <label for="join-name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="join-name" placeholder="Your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="join-email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="join-email" placeholder="your.email@domain.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="join-phone">Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="join-phone" placeholder="+91 XXXXX XXXXX" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="join-location">Location <span class="required">*</span></label>
+                    <input type="text" id="join-location" placeholder="City/State" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="join-college">College Name <span class="required">*</span></label>
+                    <input type="text" id="join-college" placeholder="Your college/university" required>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Join Now</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- SUPABASE SCRIPT (Load First) -->
+    <script async src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/+esm"></script>
+
+    <!-- INITIALIZE SUPABASE & MODAL FUNCTIONS -->
+    <script type="module">
+        // Import Supabase
+        import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/+esm';
+        
+        // Initialize Supabase
+        const supabase = createClient('https://lxhvxqycecgeiwdmepvj.supabase.co', 'sb_publishable_YJpMNvF3SGLe6zXUxhn5qg_v3rEosWc');
+        
+        // Make supabase global so other scripts can access it
+        window.supabase = supabase;
+
+        // Modal functions - Global scope
+        window.openJoinModal = function() {
+            const modal = document.getElementById('joinModal');
+            if (modal) {
+                modal.classList.add('show');
+                console.log('Modal opened');
+            } else {
+                console.error('Modal element not found');
+            }
+        }
+
+        window.closeJoinModal = function() {
+            const modal = document.getElementById('joinModal');
+            if (modal) {
+                modal.classList.remove('show');
+            }
+        }
+
+        // Filter events by type
+        window.filterEvents = function(filter) {
+            const carousel = document.getElementById('eventsCarousel');
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            
+            // Update active tab button
+            tabBtns.forEach(btn => {
+                if (btn.getAttribute('data-tab') === filter) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            // Filter events
+            const events = carousel.querySelectorAll('.event-card');
+            events.forEach(event => {
+                if (filter === 'all') {
+                    event.style.display = 'flex';
+                } else {
+                    const eventType = event.getAttribute('data-event-type');
+                    if (eventType === filter) {
+                        event.style.display = 'flex';
+                    } else {
+                        event.style.display = 'none';
+                    }
+                }
+            });
+        }
+
+        // Event Gallery Functions
+        const eventGalleryData = {
+            'AI/ML Hackathon 2025': [
+                'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800',
+                'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800',
+                'https://images.unsplash.com/photo-1552664730-d307ca884978?w=800',
+                'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800'
+            ],
+            'Cloud Computing Workshop': [
+                'https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=800',
+                'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800',
+                'https://images.unsplash.com/photo-1552664730-d307ca884978?w=800',
+                'https://images.unsplash.com/photo-1677442d019cecf8a57d325fe550d57a60b51ac1e?w=800'
+            ],
+            'Web3 & Blockchain Summit': [
+                'https://images.unsplash.com/photo-1558403194-611308249627?w=800',
+                'https://images.unsplash.com/photo-1516035069371-29a08e8c1e34?w=800',
+                'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800',
+                'https://images.unsplash.com/photo-1677442d019cecf8a57d325fe550d57a60b51ac1e?w=800'
+            ],
+            'The Code Of Clues': [
+                'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800',
+                'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800',
+                'https://images.unsplash.com/photo-1552664730-d307ca884978?w=800',
+                'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800'
+            ],
+            'TechPath 1.0': [
+                './TechPath 1.0 - 31 May (offline)-20260210T152014Z-1-001/TechPath 1.0 - 31 May (offline)/Screenshot_2025-08-24-09-27-41-282_com.linkedin.android.png',
+                './TechPath 1.0 - 31 May (offline)-20260210T152014Z-1-001/TechPath 1.0 - 31 May (offline)/Screenshot_2025-08-24-09-27-57-083_com.linkedin.android.png',
+                './TechPath 1.0 - 31 May (offline)-20260210T152014Z-1-001/TechPath 1.0 - 31 May (offline)/Screenshot_2025-08-24-09-28-08-512_com.linkedin.android.png',
+                './TechPath 1.0 - 31 May (offline)-20260210T152014Z-1-001/TechPath 1.0 - 31 May (offline)/Screenshot_2025-08-24-09-28-17-360_com.linkedin.android.png'
+            ],
+            'TechPath 2.0': [
+                './TechPath 2.0 - 31 Aug (offline)-20260210T152134Z-1-001/TechPath 2.0 - 31 Aug (offline)/IMG-20250830-WA0101.jpg',
+                './TechPath 2.0 - 31 Aug (offline)-20260210T152134Z-1-001/TechPath 2.0 - 31 Aug (offline)/IMG-20250830-WA0102.jpg',
+                './TechPath 2.0 - 31 Aug (offline)-20260210T152134Z-1-001/TechPath 2.0 - 31 Aug (offline)/IMG-20250830-WA0103.jpg',
+                './TechPath 2.0 - 31 Aug (offline)-20260210T152134Z-1-001/TechPath 2.0 - 31 Aug (offline)/IMG-20250830-WA0104.jpg'
+            ],
+            'Data Science Workshop': [
+                'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800',
+                'https://images.unsplash.com/photo-1552664730-d307ca884978?w=800',
+                'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800',
+                'https://images.unsplash.com/photo-1677442d019cecf8a57d325fe550d57a60b51ac1e?w=800'
+            ],
+            'Gen AI Workshop': [
+                './Gen AI Workshop - 23 March (online)-20260210T151643Z-1-001/Gen AI Workshop - 23 March (online)/Screenshot_2025-08-24-09-11-15-446_com.linkedin.android.png',
+                './Gen AI Workshop - 23 March (online)-20260210T151643Z-1-001/Gen AI Workshop - 23 March (online)/Screenshot_2025-08-24-09-11-45-597_com.linkedin.android.png',
+                './Gen AI Workshop - 23 March (online)-20260210T151643Z-1-001/Gen AI Workshop - 23 March (online)/Screenshot_2025-08-24-09-11-53-759_com.linkedin.android.png',
+                './Gen AI Workshop - 23 March (online)-20260210T151643Z-1-001/Gen AI Workshop - 23 March (online)/Screenshot_2025-08-24-09-12-01-374_com.linkedin.android.png'
+            ],
+            'Research Mastery Workshop': [
+                './Research Mastery Workshop - 29 March (online)-20260210T151643Z-1-001/Research Mastery Workshop - 29 March (online)/Screenshot_2025-08-24-09-19-51-305_com.linkedin.android-edit.jpg',
+                './Research Mastery Workshop - 29 March (online)-20260210T151643Z-1-001/Research Mastery Workshop - 29 March (online)/Screenshot_2025-08-24-09-20-29-954_com.linkedin.android.png',
+                './Research Mastery Workshop - 29 March (online)-20260210T151643Z-1-001/Research Mastery Workshop - 29 March (online)/Screenshot_2025-08-24-09-20-40-468_com.linkedin.android.png',
+                './Research Mastery Workshop - 29 March (online)-20260210T151643Z-1-001/Research Mastery Workshop - 29 March (online)/Screenshot_2025-08-24-09-20-47-134_com.linkedin.android.png'
+            ],
+            'Snap the Lens': [
+                './Snap the Lens-20260210T152009Z-1-001/Snap the Lens/1757297345472.jfif',
+                './Snap the Lens-20260210T152009Z-1-001/Snap the Lens/1759074792330.jfif',
+                './Snap the Lens-20260210T152009Z-1-001/Snap the Lens/1759074797209.jfif',
+                './Snap the Lens-20260210T152009Z-1-001/Snap the Lens/1759074805673.jfif'
+            ],
+            'Tech Baithak': [
+                './Tech Baithak-20260210T152012Z-1-001/Tech Baithak/1762316348816.jfif',
+                './Tech Baithak-20260210T152012Z-1-001/Tech Baithak/1763281788998.jfif',
+                './Tech Baithak-20260210T152012Z-1-001/Tech Baithak/1763281789454.jfif',
+                './Tech Baithak-20260210T152012Z-1-001/Tech Baithak/1763281789586.jfif'
+            ]
+        };
+
+        window.openEventGallery = function(eventName) {
+            const modal = document.getElementById('eventGalleryModal');
+            const title = document.getElementById('galleryTitle');
+            const grid = document.getElementById('galleryGrid');
+            
+            if (modal && title && grid) {
+                title.textContent = eventName + ' - Gallery';
+                grid.innerHTML = '';
+                
+                const photos = eventGalleryData[eventName] || [];
+                photos.forEach((photoUrl, index) => {
+                    const card = document.createElement('div');
+                    card.className = 'gallery-card';
+                    
+                    const img = document.createElement('img');
+                    img.src = photoUrl;
+                    img.alt = eventName + ' photo ' + (index + 1);
+                    img.loading = 'lazy';
+                    
+                    card.appendChild(img);
+                    grid.appendChild(card);
+                });
+                
+                modal.classList.add('show');
+            }
+        }
+
+        window.closeEventGallery = function() {
+            const modal = document.getElementById('eventGalleryModal');
+            if (modal) {
+                modal.classList.remove('show');
+            }
+        }
+
+        // Close modals when clicking outside
+        document.addEventListener('click', function(event) {
+            const joinModal = document.getElementById('joinModal');
+            const galleryModal = document.getElementById('eventGalleryModal');
+            
+            if (joinModal && event.target === joinModal) {
+                closeJoinModal();
+            }
+            if (galleryModal && event.target === galleryModal) {
+                closeEventGallery();
+            }
+        });
+    </script>
+
+    <script src="script.js"></script>
+
+    <!-- FORM HANDLERS (Load Last) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // ========== JOIN FORM HANDLER ==========
+            const joinForm = document.getElementById('joinForm');
+            if (joinForm) {
+                joinForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    
+                    const name = document.getElementById('join-name').value;
+                    const email = document.getElementById('join-email').value;
+                    const phone = document.getElementById('join-phone').value;
+                    const location = document.getElementById('join-location').value;
+                    const college = document.getElementById('join-college').value;
+
+                    try {
+                        const { data, error } = await supabase
+                            .from('join_community')
+                            .insert([{
+                                name: name,
+                                email: email,
+                                phone: phone,
+                                location: location,
+                                college: college,
+                                created_at: new Date().toISOString()
+                            }]);
+
+                        if (error) {
+                            console.error('Supabase error:', error);
+                            alert('Error: ' + error.message);
+                        } else {
+                            alert('✓ Successfully joined! Welcome to Tech Vriksh community!');
+                            joinForm.reset();
+                            closeJoinModal();
+                        }
+                    } catch (err) {
+                        console.error('Error:', err);
+                        alert('Error: ' + err.message);
+                    }
+                });
+            }
+
+            // ========== CONTACT FORM HANDLER ==========
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    
+                    const name = document.getElementById('contact-name').value;
+                    const email = document.getElementById('contact-email').value;
+                    const purpose = document.getElementById('contact-purpose').value;
+                    const message = document.getElementById('contact-message').value;
+
+                    try {
+                        const { data, error } = await supabase
+                            .from('contact_inquiries')
+                            .insert([{
+                                name: name,
+                                email: email,
+                                purpose: purpose,
+                                message: message,
+                                created_at: new Date().toISOString()
+                            }]);
+
+                        if (error) {
+                            console.error('Supabase error:', error);
+                            alert('Error: ' + error.message);
+                        } else {
+                            alert('✓ Thank you! We have received your message. We will get back to you soon.');
+                            contactForm.reset();
+                        }
+                    } catch (err) {
+                        console.error('Error:', err);
+                        alert('Error: ' + err.message);
+                    }
+                });
+            }
+
+            // ========== PARTNERSHIP FORM HANDLER ==========
+            const sponsorForm = document.getElementById('sponsorForm');
+            if (sponsorForm) {
+                sponsorForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    
+                    const companyName = document.getElementById('company-name').value;
+                    const email = document.getElementById('email').value;
+                    const contactPerson = document.getElementById('contact-person').value;
+                    const phone = document.getElementById('phone').value;
+                    const partnershipType = document.getElementById('partnership-type').value;
+                    const objectives = document.getElementById('objectives').value;
+
+                    try {
+                        if (!window.supabase) {
+                            alert('Database connection not ready. Please try again.');
+                            return;
+                        }
+                        
+                        const { data, error } = await window.supabase
+                            .from('partnership_inquiries')
+                            .insert([{
+                                company_name: companyName,
+                                email: email,
+                                contact_person: contactPerson,
+                                phone: phone,
+                                partnership_type: partnershipType,
+                                objectives: objectives,
+                                created_at: new Date().toISOString()
+                            }]);
+
+                        if (error) {
+                            console.error('Supabase error:', error);
+                            alert('Error: ' + error.message);
+                        } else {
+                            alert('✓ Partnership inquiry submitted! We will contact you soon.');
+                            sponsorForm.reset();
+                        }
+                    } catch (err) {
+                        console.error('Error:', err);
+                        alert('Error: ' + err.message);
+                    }
+                });
+            }
+
+            // ========== QUICK REGISTRATION FORM HANDLER ==========
+            const regForm = document.getElementById('regForm');
+            if (regForm) {
+                regForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    const email = document.getElementById('email').value;
+                    const password = document.getElementById('password').value;
+
+                    try {
+                        if (!window.supabase) {
+                            alert('Database connection not ready. Please try again.');
+                            return;
+                        }
+                        
+                        // Use Supabase Auth to sign up
+                        const { data, error } = await window.supabase.auth.signUp({
+                            email: email,
+                            password: password
+                        });
+
+                        if (error) {
+                            console.error('Auth error:', error);
+                            alert('Registration error: ' + error.message);
+                        } else {
+                            alert('✓ Registration successful! Check your email to verify your account.');
+                            regForm.reset();
+                        }
+                    } catch (err) {
+                        console.error('Error:', err);
+                        alert('Error: ' + err.message);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
